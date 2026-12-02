@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/chubut/acts",
+ "path": "argentina/chubut/acts",
+ "acts": 399,
+ "future_branch": "futuro",
+ "publisher": "Honorable Legislatura de la Provincia del Chubut",
+ "name": "Chubut",
+ "code": "AR-U",
+ "language": "es",
+ "coverage": "399 acts, 399 dated versions from 2013-12-21 to 2026-10-04; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2013-12-21",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Honorable Legislatura de la Provincia del Chubut.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
